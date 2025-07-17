@@ -1,0 +1,29 @@
+@import "tailwindcss";
+.bg-screen{
+    background: #292625e7;
+}
+
+.bg-questioncard{
+    background:  #776463;
+}
+
+.question-container{
+     background: #f3af9a;
+    
+}
+.question-container:hover{
+   background: #f7c2b3;
+    transform: scale(1.01);
+}
+
+.bg-default{
+    background: #5e5856;
+}
+
+.bg-button{
+    background:#A57163 ;
+}
+
+.green-bg{
+    background: #61562a;
+}
